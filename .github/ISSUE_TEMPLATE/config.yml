@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📃 Build Lunaris AOSP
+    url: https://github.com/Lunaris-AOSP/android/
+    about: See Lunaris AOSP build documentation
+  - name: 🗨 Telegram
+    url: https://t.me/lunaris_hub
+    about: Join the rom chat on Telegram

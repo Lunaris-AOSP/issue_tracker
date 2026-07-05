@@ -1,0 +1,142 @@
+name: "🐞 Bug Report"
+description: Report a bug or unexpected behavior in Lunaris AOSP
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # 🐞 Lunaris AOSP Bug Report
+
+        Thank you for helping improve **Lunaris AOSP**.
+
+        Before opening a new issue:
+
+        - Search existing issues to make sure your bug hasn't already been reported.
+        - Reproduce the issue on the latest official build.
+        - Attach logs whenever possible. Reports without logs may be difficult to investigate.
+        - Device-specific issues are only supported for officially maintained devices.
+
+  - type: dropdown
+    attributes:
+      label: Bug category
+      description: Select the category that best matches the issue.
+      options:
+        - User Interface (UI)
+        - Feature not working
+        - Performance
+        - Battery
+        - System crash / Bootloop
+        - Source code
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Device
+      description: |
+        Enter your device name and codename.
+
+        Example:
+        Pixel 8 Pro (husky)
+    validations:
+      required: true
+
+  - type: dropdown
+    attributes:
+      label: Android version
+      options:
+        - Android 16
+        - Android 17
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Lunaris AOSP version
+      description: |
+        Enter the exact build version or build date.
+
+        Example:
+        v3.12
+        2026-07-05
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Bug description
+      description: Clearly describe what is happening and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: Provide clear steps so the issue can be reproduced.
+      placeholder: |
+        1. Open Settings
+        2. Navigate to...
+        3. Tap...
+        4. Observe the issue
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Expected behavior
+      description: What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Relevant logs
+      description: |
+        Attach logcat, kernel logs, recovery logs, or build logs if applicable.
+
+        The content will automatically be formatted as code.
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Screenshots or screen recordings
+      description: Upload screenshots or videos that demonstrate the issue.
+      placeholder: Drag and drop files here.
+    validations:
+      required: false
+
+  - type: textarea
+    attributes:
+      label: Additional information
+      description: Include anything else that may help reproduce or diagnose the issue.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Checklist
+      description: Please confirm the following before submitting.
+      options:
+        - label: I am using the latest official Lunaris AOSP build available for my device.
+          required: true
+
+        - label: My device is officially supported by Lunaris AOSP.
+          required: true
+
+        - label: I have searched existing issues and confirmed this has not already been reported.
+          required: true
+
+        - label: I can reproduce this issue consistently.
+          required: true
+
+        - label: I have included all requested information, including logs whenever possible.
+          required: true
+
+        - label: I understand that incomplete reports may be closed without further investigation.
+          required: true
